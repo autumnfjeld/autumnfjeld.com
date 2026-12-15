@@ -32,4 +32,4 @@ Recommended Cloudflare Pages settings:
 
 ## Notes
 
-This project is a static site generated from the source files in `src/` and output to `public/` during the build step. Thank you.
+This project is a static site generated from the source files in `src/` and output to `public/` during the build step. 
