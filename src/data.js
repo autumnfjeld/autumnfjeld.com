@@ -51,15 +51,17 @@ var workExperience = [
    {
     order: 19,
     company: "IDVerse @ LexisNexis Risk Solutions",
-    description: "DVerse, a LexisNexis Risk Solutions company, provides AI-powered identity verification that helps banks and other businesses detect fraud from a selfie and photo ID.",
+    description: "IDVerse, a LexisNexis Risk Solutions company, provides AI-powered identity verification that helps banks and other businesses detect fraud from a selfie and photo ID.",
     title: "Senior Technical Product Manager",
     location: "Sydney | Remote",
     startDate: "December 2025",
     endDate: "Present",
     companyBlurb: "WordPress.com is a hosted blogging platform and website builder. Automattic is the parent company of WordPress.com, WooCommerce Jetpack, and many other products.",
     items: [
-      `Transformed a reactive DevOps team into a planned, documented organization, introducing project planning, Jira ticketing, and written documentation. Helped the group move from startup scramble to the structured processes expected after its acquisition by LexisNexis Risk.`,
-    'Serve as the conduit between DevOps and the teams it serves, improving communication with software developers and customer-facing teams who depend on DevOps support. Manage development of internal tooling that lets non-technical staff configure the company’s digital ID verification software.'
+      `<b>Instrumental in migrating 300 environments for 150 customers in under five months</b>, against an original timeline of more than a year. Built the project structure and processes that kept support, DevOps, development and QA in sync, and kept customers informed and reassured.`,
+      `<b>Led operational maturity improvements</b> across DevOps, machine learning and application engineering teams after the LexisNexis Risk acquisition, introducing structured Jira practices, documentation standards and cross-team delivery visibility. Reduced reliance on individual experts by moving operational decisions out of Slack into durable systems of record.`,
+      `<b>Manage internal tooling</b> that lets non-technical staff configure the company’s digital ID verification software, from gathering feedback and prioritising to release and user training.`,
+      `<b>Ran the AI-DLC adoption program</b> for the development teams: completed the training myself, rallied support, guided developers through getting started, and organised cross-functional workshops where teams applied it to a real feature.`
     ]
   },
   {
